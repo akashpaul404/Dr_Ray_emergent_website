@@ -1,0 +1,53 @@
+{
+  "brand": {
+    "name": "Ray Dental Care",
+    "doctor": "Dr. Rishi Ray MDS",
+    "specialization": "Prosthodontics and Oral Implantology",
+    "tagline": "Precision Prosthodontics & Advanced Dental Implantology in Siliguri",
+    "rating": "4.8/5 Google Rating",
+    "address": "Gate No. 3, P.O. Shivmandir, Opposite North Bengal University, Kadamtala, Siliguri, West Bengal – 734011, India",
+    "phone": "+91 96144 07352",
+    "hours": "Monday–Saturday, 6:00 PM–8:30 PM",
+    "hospital_affiliation": "Associate Consultant at Neotia Getwel Multispeciality Hospital, Siliguri"
+  },
+  "typography": {
+    "headline": "Cormorant Garamond, serif",
+    "body": "Plus Jakarta Sans, sans-serif",
+    "mono": "JetBrains Mono, monospace"
+  },
+  "colors": {
+    "primary": "#0F2826",
+    "accent": "#C5A880",
+    "surface": "#F9F8F6",
+    "card": "#FFFFFF",
+    "text_main": "#111827",
+    "text_muted": "#4B5563",
+    "border": "#E5E7EB"
+  },
+  "image_urls": {
+    "clinic_hero": "https://images.unsplash.com/photo-1629909613654-28e377c37b09?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MDV8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBkZW50YWwlMjBjbGluaWMlMjBpbnRlcmlvciUyMGRvY3RvciUyMHBhdGllbnR8ZW58MHx8fHwxNzk4NzA5MTQxfDA&ixlib=rb-4.1.0&q=85",
+    "doctor_portrait": "https://images.unsplash.com/photo-1674775372058-c4c8813c6611?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1NzZ8MHwxfHNlYXJjaHwyfHxwcm9mZXNzaW9uYWwlMjBtYWxlJTIwZG9jdG9yJTIwZGVudGlzdCUyMHBvcnRyYWl0fGVufDB8fHx8MTc5ODcwOTE0NHww&ixlib=rb-4.1.0&q=85",
+    "treatment_implants": "https://images.unsplash.com/photo-1777331903190-341a3dd0441b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MDV8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjBkZW50YWwlMjBjbGluaWMlMjBpbnRlcmlvciUyMGRvY3RvciUyMHBhdGllbnR8ZW58MHx8fHwxNzk4NzA5MTQxfDA&ixlib=rb-4.1.0&q=85",
+    "clinic_interior": "https://images.unsplash.com/photo-1606811842243-af7e16970c1f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MDV8MHwxfHNlYXJjaHw0fHxtb2Rlcm4lMjBkZW50YWwlMjBjbGluaWMlMjBpbnRlcmlvciUyMGRvY3RvciUyMHBhdGllbnR8ZW58MHx8fHwxNzk4NzA5MTQxfDA&ixlib=rb-4.1.0&q=85"
+  },
+  "components": [
+    "Navbar",
+    "HeroKinetic",
+    "MarqueeRibbon",
+    "DoctorCredentials",
+    "TreatmentsCatalog",
+    "ImplantsSection",
+    "SmileDesigningSection",
+    "PatientReviews",
+    "GalleryGrid",
+    "ClinicLocationHours",
+    "BookingModal",
+    "FAQSection",
+    "PersistentMobileActionBar",
+    "Footer"
+  ],
+  "accessibility": {
+    "wcag": "AA compliant",
+    "data_testid_required": true
+  }
+}
